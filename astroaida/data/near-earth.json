@@ -1,8 +1,80 @@
 {
   "source": "NASA NeoWs",
-  "fetched_at": "2026-11-28T04:28:50.755891+00:00",
+  "fetched_at": "2026-11-29T03:26:43.364050+00:00",
   "status": "live",
   "asteroids": [
+    {
+      "date": "2026-11-29",
+      "name": "(2014 WZ365)",
+      "estimated_diameter_km": {
+        "min": 0.0167708462,
+        "max": 0.0375007522
+      },
+      "miss_distance_km": 68783501,
+      "velocity_km_s": 26.2374228873,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3699892"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "(2015 HZ116)",
+      "estimated_diameter_km": {
+        "min": 0.0350392641,
+        "max": 0.0783501764
+      },
+      "miss_distance_km": 34230527,
+      "velocity_km_s": 10.989436,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3718321"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "(2016 CE30)",
+      "estimated_diameter_km": {
+        "min": 0.1198270801,
+        "max": 0.2679414966
+      },
+      "miss_distance_km": 48520536,
+      "velocity_km_s": 2.6985498946,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3741976"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "(2018 PN22)",
+      "estimated_diameter_km": {
+        "min": 0.008405334,
+        "max": 0.0187948982
+      },
+      "miss_distance_km": 64692879,
+      "velocity_km_s": 14.1662053361,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3826807"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "(2018 VY5)",
+      "estimated_diameter_km": {
+        "min": 0.1326034968,
+        "max": 0.2965104328
+      },
+      "miss_distance_km": 45000053,
+      "velocity_km_s": 9.9861732933,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3836137"
+    },
+    {
+      "date": "2026-11-29",
+      "name": "(2019 WU1)",
+      "estimated_diameter_km": {
+        "min": 0.0139493823,
+        "max": 0.0311917671
+      },
+      "miss_distance_km": 23795825,
+      "velocity_km_s": 9.6695008116,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3893447"
+    },
     {
       "date": "2026-11-28",
       "name": "217628 Lugh (1990 HA)",
@@ -10,8 +82,8 @@
         "min": 1.2261821132,
         "max": 2.7418265579
       },
-      "miss_distance_km": 10586567,
-      "velocity_km_s": 17.7093100425,
+      "miss_distance_km": 10586568,
+      "velocity_km_s": 17.7093096897,
       "hazardous": true,
       "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2217628"
     },
@@ -86,30 +158,6 @@
       "velocity_km_s": 5.9375861424,
       "hazardous": false,
       "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3869331"
-    },
-    {
-      "date": "2026-11-22",
-      "name": "(2008 GS3)",
-      "estimated_diameter_km": {
-        "min": 0.0934447651,
-        "max": 0.2089488469
-      },
-      "miss_distance_km": 73976805,
-      "velocity_km_s": 22.9654328762,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3408586"
-    },
-    {
-      "date": "2026-11-22",
-      "name": "(2010 HG20)",
-      "estimated_diameter_km": {
-        "min": 0.1394938229,
-        "max": 0.3119176705
-      },
-      "miss_distance_km": 16326166,
-      "velocity_km_s": 10.4751441403,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3518084"
     },
     {
       "date": "2026-11-27",
@@ -358,8 +406,8 @@
         "min": 0.1283970296,
         "max": 0.2871044863
       },
-      "miss_distance_km": 20152442,
-      "velocity_km_s": 13.8146596713,
+      "miss_distance_km": 20152443,
+      "velocity_km_s": 13.8146583104,
       "hazardous": false,
       "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2481442"
     },

@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-11-28T04:28:59.395014+00:00",
+  "fetched_at": "2026-11-29T03:27:28.599030+00:00",
   "status": "live",
-  "target_date": "2026-11-29",
+  "target_date": "2026-11-30",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,49 +10,12 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-11-29T00:00:00+01:00",
-    "end_local": "2026-11-30T12:00:00+01:00"
+    "start_local": "2026-11-30T00:00:00+01:00",
+    "end_local": "2026-12-01T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261128_17_100-in-the-sky-org-bfa3b47e0c87-2026-11-29",
-      "type": "other",
-      "title_es": "El cúmulo de las Híades está bien situado",
-      "title_translation_status": "translated",
-      "summary_es": "El cúmulo estelar abierto de las Híades (Collinder 50; magnitud 1,0) en Tauro culmina alrededor de la medianoche, hora local.",
-      "start_local": "2026-11-29T00:56:34+01:00",
-      "visibility": {
-        "status": "contextual",
-        "label": "Acontecimiento astronómico",
-        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261128_17_100"
-      }
-    },
-    {
-      "id": "20261129_15_100-in-the-sky-org-b7b45718ace4-2026-11-29",
-      "type": "other",
-      "title_es": "Acercamiento de la Luna y M44",
-      "title_translation_status": "translated",
-      "summary_es": "La Luna y M44 pasan cerca una de la otra",
-      "start_local": "2026-11-29T01:10:42+01:00",
-      "visibility": {
-        "status": "visible",
-        "label": "Visible",
-        "reason": "Luna observable sobre el horizonte en cielo nocturno.",
-        "altitude_deg": 29.8,
-        "azimuth_deg": 87.7,
-        "sun_altitude_deg": -73.9
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261129_15_100"
-      }
-    },
-    {
-      "id": "20261130_15_100-in-the-sky-org-18386cea40eb-2026-11-29",
+      "id": "20261130_15_100-in-the-sky-org-18386cea40eb-2026-11-30",
       "type": "other",
       "title_es": "Gran aproximación de la Luna y Júpiter",
       "title_translation_status": "translated",
@@ -72,7 +35,7 @@
       }
     },
     {
-      "id": "20261130_16_100-in-the-sky-org-1d575fe2db54-2026-11-29",
+      "id": "20261130_16_100-in-the-sky-org-1d575fe2db54-2026-11-30",
       "type": "other",
       "title_es": "Ocultación lunar de Júpiter",
       "title_translation_status": "translated",
@@ -92,11 +55,11 @@
       }
     },
     {
-      "id": "20261130_20_100-in-the-sky-org-04710092a554-2026-11-29",
+      "id": "20261130_20_100-in-the-sky-org-04710092a554-2026-11-30",
       "type": "conjunction",
       "title_es": "Conjunción",
       "title_translation_status": "deterministic",
-      "summary_es": "La Luna y Júpiter comparten la misma ascensión recta, con una separación de 1°09'",
+      "summary_es": "La Luna y Júpiter comparten la misma ascensión recta, con una separación de 1°09'.",
       "start_local": "2026-11-30T10:15:56+01:00",
       "visibility": {
         "status": "not_visible",
@@ -110,14 +73,86 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20261130_20_100"
       }
+    },
+    {
+      "id": "20261130_16_101-in-the-sky-org-30a02dd0ef5c-2026-11-30",
+      "type": "other",
+      "title_es": "Ocultación lunar de Régulo",
+      "title_translation_status": "translated",
+      "summary_es": "La Luna pasará por delante de Régulo (Alfa Leonis), creando una ocultación lunar visible desde Nueva Zelanda y la isla Norfolk.",
+      "start_local": "2026-11-30T15:24:57+01:00",
+      "visibility": {
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261130_16_101"
+      }
+    },
+    {
+      "id": "20261130_15_101-in-the-sky-org-9674c49957d2-2026-11-30",
+      "type": "other",
+      "title_es": "Gran acercamiento de la Luna y Marte",
+      "title_translation_status": "translated",
+      "summary_es": "La Luna y Marte pasan cerca el uno del otro",
+      "start_local": "2026-11-30T17:54:59+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -40.4°).",
+        "altitude_deg": -40.4,
+        "azimuth_deg": 339.3,
+        "sun_altitude_deg": 1.5
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261130_15_101"
+      }
+    },
+    {
+      "id": "20261130_20_101-in-the-sky-org-ca1f8d0da36b-2026-11-30",
+      "type": "conjunction",
+      "title_es": "Conjunción",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna y Marte comparten la misma ascensión recta, con una separación de 3°20'.",
+      "start_local": "2026-11-30T20:34:12+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -38.8°).",
+        "altitude_deg": -38.8,
+        "azimuth_deg": 28.9,
+        "sun_altitude_deg": -28.4
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261130_20_101"
+      }
+    },
+    {
+      "id": "20261201_08_100-in-the-sky-org-1ecef65e8123-2026-11-30",
+      "type": "lunar_phase",
+      "title_es": "Cuarto menguante",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna alcanza la fase de cuarto menguante: sale por el este alrededor de la medianoche y se ve alta en el cielo al amanecer.",
+      "start_local": "2026-12-01T07:09:15+01:00",
+      "visibility": {
+        "status": "visible",
+        "label": "Visible",
+        "reason": "Luna observable sobre el horizonte en cielo nocturno.",
+        "altitude_deg": 58.9,
+        "azimuth_deg": 172.8,
+        "sun_altitude_deg": -13.2
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261201_08_100"
+      }
     }
   ],
-  "weather": {
-    "cloud_cover": 50.61904761904762,
-    "visibility": 39600.0,
-    "precipitation_probability": 0,
-    "temperature": 10.3
-  },
+  "weather": {},
   "sources": [
     {
       "name": "In-The-Sky",
