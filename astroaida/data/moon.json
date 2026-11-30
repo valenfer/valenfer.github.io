@@ -1,12 +1,12 @@
 {
   "source": "AstronomyAPI + Astronomy Engine",
-  "fetched_at": "2026-11-29T03:26:43.365777+00:00",
+  "fetched_at": "2026-11-30T03:53:53.166997+00:00",
   "status": "live",
-  "phase": "Waning Gibbous",
-  "phase_degrees": 242.76,
-  "illumination": 0.728861,
-  "distance_km": 361720.41506,
-  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/6c430f3e4800e2d0fae6d6e43cc7d5c053bcf869f51b9228824456179a246f78.png",
+  "phase": "Last Quarter",
+  "phase_degrees": 256.103,
+  "illumination": 0.620086,
+  "distance_km": 366928.15619,
+  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/6764738cb09907eb938192cf6226613eec0fb3b69b331dcc385ca099d1024625.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,
