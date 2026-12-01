@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-11-30T03:54:28.991416+00:00",
+  "fetched_at": "2026-12-01T11:26:27.843919+00:00",
   "status": "live",
-  "target_date": "2026-12-01",
+  "target_date": "2026-12-02",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,32 +10,34 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-01T00:00:00+01:00",
-    "end_local": "2026-12-02T12:00:00+01:00"
+    "start_local": "2026-12-02T00:00:00+01:00",
+    "end_local": "2026-12-03T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261201_08_100-in-the-sky-org-1ecef65e8123-2026-12-01",
-      "type": "lunar_phase",
-      "title_es": "Cuarto menguante",
+      "id": "20261202_10_100-in-the-sky-org-f43e9fbf85b1-2026-12-02",
+      "type": "meteor_shower",
+      "title_es": "Lluvia de meteoros",
       "title_translation_status": "deterministic",
-      "summary_es": "La Luna alcanza la fase de cuarto menguante: sale por el este alrededor de la medianoche y se ve alta en el cielo al amanecer.",
-      "start_local": "2026-12-01T07:09:15+01:00",
+      "summary_es": "La lluvia de meteoros Feónicidas alcanza su punto álgido",
+      "start_local": "2026-12-02T14:35:32+01:00",
       "visibility": {
-        "status": "visible",
-        "label": "Visible",
-        "reason": "Luna observable sobre el horizonte en cielo nocturno.",
-        "altitude_deg": 58.9,
-        "azimuth_deg": 172.8,
-        "sun_altitude_deg": -13.2
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261201_08_100"
+        "url": "https://in-the-sky.org/news.php?id=20261202_10_100"
       }
     }
   ],
-  "weather": {},
+  "weather": {
+    "cloud_cover": 7.238095238095238,
+    "visibility": 39840.0,
+    "precipitation_probability": 0,
+    "temperature": 10.6
+  },
   "sources": [
     {
       "name": "In-The-Sky",

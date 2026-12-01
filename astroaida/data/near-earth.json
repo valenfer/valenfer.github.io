@@ -1,6 +1,6 @@
 {
   "source": "NASA NeoWs",
-  "fetched_at": "2026-11-30T03:53:53.165383+00:00",
+  "fetched_at": "2026-12-01T11:26:25.777604+00:00",
   "status": "live",
   "asteroids": [
     {
@@ -82,8 +82,8 @@
         "min": 1.2261821132,
         "max": 2.7418265579
       },
-      "miss_distance_km": 10586568,
-      "velocity_km_s": 17.7093097357,
+      "miss_distance_km": 10586576,
+      "velocity_km_s": 17.7093051427,
       "hazardous": true,
       "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2217628"
     },
@@ -508,88 +508,52 @@
       "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3837564"
     },
     {
-      "date": "2026-11-24",
-      "name": "481442 (2006 WO3)",
+      "date": "2026-12-01",
+      "name": "480883 (2001 YE4)",
       "estimated_diameter_km": {
-        "min": 0.1283970296,
-        "max": 0.2871044863
+        "min": 0.1756123185,
+        "max": 0.3926810818
       },
-      "miss_distance_km": 20152443,
-      "velocity_km_s": 13.8146583104,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2481442"
+      "miss_distance_km": 10693016,
+      "velocity_km_s": 11.5821962003,
+      "hazardous": true,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2480883"
     },
     {
-      "date": "2026-11-24",
-      "name": "(2005 UX5)",
+      "date": "2026-12-01",
+      "name": "(2002 JQ9)",
       "estimated_diameter_km": {
-        "min": 0.1536579294,
-        "max": 0.3435895754
+        "min": 0.3771854893,
+        "max": 0.8434123941
       },
-      "miss_distance_km": 36576877,
-      "velocity_km_s": 12.8344416641,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3297361"
+      "miss_distance_km": 41304041,
+      "velocity_km_s": 14.3279222018,
+      "hazardous": true,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3125005"
     },
     {
-      "date": "2026-11-24",
-      "name": "(2006 KK89)",
+      "date": "2026-12-01",
+      "name": "(2012 XG)",
       "estimated_diameter_km": {
-        "min": 0.0780827277,
-        "max": 0.1745982871
+        "min": 0.04411182,
+        "max": 0.0986370281
       },
-      "miss_distance_km": 16685425,
-      "velocity_km_s": 10.8923253421,
+      "miss_distance_km": 33068926,
+      "velocity_km_s": 16.8281444819,
       "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3335046"
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3619273"
     },
     {
-      "date": "2026-11-24",
-      "name": "(2010 GK65)",
+      "date": "2026-12-01",
+      "name": "(2015 XY261)",
       "estimated_diameter_km": {
-        "min": 0.0334622374,
-        "max": 0.0748238376
+        "min": 0.0096506147,
+        "max": 0.0215794305
       },
-      "miss_distance_km": 70436856,
-      "velocity_km_s": 19.5276123862,
+      "miss_distance_km": 32686281,
+      "velocity_km_s": 18.4149157058,
       "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3516408"
-    },
-    {
-      "date": "2026-11-24",
-      "name": "(2015 NG3)",
-      "estimated_diameter_km": {
-        "min": 0.1214940408,
-        "max": 0.2716689341
-      },
-      "miss_distance_km": 51265373,
-      "velocity_km_s": 15.2827183919,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3723949"
-    },
-    {
-      "date": "2026-11-24",
-      "name": "(2017 RK15)",
-      "estimated_diameter_km": {
-        "min": 0.0194336768,
-        "max": 0.0434550225
-      },
-      "miss_distance_km": 44352994,
-      "velocity_km_s": 20.7037832782,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3781451"
-    },
-    {
-      "date": "2026-11-24",
-      "name": "(2018 YG)",
-      "estimated_diameter_km": {
-        "min": 0.0366906138,
-        "max": 0.0820427065
-      },
-      "miss_distance_km": 58286693,
-      "velocity_km_s": 18.856140734,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3836941"
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3736517"
     }
   ]
 }
