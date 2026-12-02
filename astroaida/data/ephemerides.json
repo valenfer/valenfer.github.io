@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-01T11:26:27.843919+00:00",
+  "fetched_at": "2026-12-02T17:59:08.672347+00:00",
   "status": "live",
-  "target_date": "2026-12-02",
+  "target_date": "2026-12-03",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,33 +10,15 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-02T00:00:00+01:00",
-    "end_local": "2026-12-03T12:00:00+01:00"
+    "start_local": "2026-12-03T00:00:00+01:00",
+    "end_local": "2026-12-04T12:00:00+01:00"
   },
-  "events": [
-    {
-      "id": "20261202_10_100-in-the-sky-org-f43e9fbf85b1-2026-12-02",
-      "type": "meteor_shower",
-      "title_es": "Lluvia de meteoros",
-      "title_translation_status": "deterministic",
-      "summary_es": "La lluvia de meteoros Feónicidas alcanza su punto álgido",
-      "start_local": "2026-12-02T14:35:32+01:00",
-      "visibility": {
-        "status": "contextual",
-        "label": "Acontecimiento astronómico",
-        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261202_10_100"
-      }
-    }
-  ],
+  "events": [],
   "weather": {
-    "cloud_cover": 7.238095238095238,
-    "visibility": 39840.0,
+    "cloud_cover": 1.5714285714285714,
+    "visibility": 39740.0,
     "precipitation_probability": 0,
-    "temperature": 10.6
+    "temperature": 10.9
   },
   "sources": [
     {
