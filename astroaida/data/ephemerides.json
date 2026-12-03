@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-02T17:59:08.672347+00:00",
+  "fetched_at": "2026-12-03T21:57:43.124324+00:00",
   "status": "live",
-  "target_date": "2026-12-03",
+  "target_date": "2026-12-04",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,15 +10,36 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-03T00:00:00+01:00",
-    "end_local": "2026-12-04T12:00:00+01:00"
+    "start_local": "2026-12-04T00:00:00+01:00",
+    "end_local": "2026-12-05T12:00:00+01:00"
   },
-  "events": [],
+  "events": [
+    {
+      "id": "20261205_20_100-in-the-sky-org-578bf64da246-2026-12-04",
+      "type": "conjunction",
+      "title_es": "Conjunción",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna y Venus comparten la misma ascensión recta, con una separación de 7°09'",
+      "start_local": "2026-12-05T11:46:22+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "No visible",
+        "reason": "Luna no observable: altitud 31.5°, Sol a 26.8°.",
+        "altitude_deg": 31.5,
+        "azimuth_deg": 203.4,
+        "sun_altitude_deg": 26.8
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261205_20_100"
+      }
+    }
+  ],
   "weather": {
-    "cloud_cover": 1.5714285714285714,
-    "visibility": 39740.0,
+    "cloud_cover": 4.857142857142857,
+    "visibility": 39880.0,
     "precipitation_probability": 0,
-    "temperature": 10.9
+    "temperature": 10.7
   },
   "sources": [
     {
