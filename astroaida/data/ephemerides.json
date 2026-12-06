@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-05T04:02:16.760255+00:00",
+  "fetched_at": "2026-12-06T03:40:42.330554+00:00",
   "status": "live",
-  "target_date": "2026-12-06",
+  "target_date": "2026-12-07",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,17 +10,17 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-06T00:00:00+01:00",
-    "end_local": "2026-12-07T12:00:00+01:00"
+    "start_local": "2026-12-07T00:00:00+01:00",
+    "end_local": "2026-12-08T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261206_10_100-in-the-sky-org-bb0f90165051-2026-12-06",
+      "id": "20261207_10_100-in-the-sky-org-7b635f76d650-2026-12-07",
       "type": "meteor_shower",
       "title_es": "Lluvia de meteoros",
       "title_translation_status": "deterministic",
-      "summary_es": "The December φ-Cassiopeid meteor shower reaches its peak",
-      "start_local": "2026-12-06T13:12:34+01:00",
+      "summary_es": "La lluvia de estrellas Puppid-Velid alcanza su punto álgido",
+      "start_local": "2026-12-07T12:50:38+01:00",
       "visibility": {
         "status": "contextual",
         "label": "Acontecimiento astronómico",
@@ -28,15 +28,35 @@
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261206_10_100"
+        "url": "https://in-the-sky.org/news.php?id=20261207_10_100"
+      }
+    },
+    {
+      "id": "20261207_20_100-in-the-sky-org-db4286b6cced-2026-12-07",
+      "type": "conjunction",
+      "title_es": "Conjunción",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna y Mercurio comparten la misma ascensión recta, con una separación de 5°47'.",
+      "start_local": "2026-12-07T23:05:51+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -70.7°).",
+        "altitude_deg": -70.7,
+        "azimuth_deg": 301.7,
+        "sun_altitude_deg": -58.3
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261207_20_100"
       }
     }
   ],
   "weather": {
-    "cloud_cover": 17.904761904761905,
-    "visibility": 44240.0,
-    "precipitation_probability": 8,
-    "temperature": 9.6
+    "cloud_cover": 13.428571428571429,
+    "visibility": 44100.0,
+    "precipitation_probability": 5,
+    "temperature": 10.6
   },
   "sources": [
     {
