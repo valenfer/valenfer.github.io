@@ -1,4 +1,5 @@
 window.RADARIA_REPORTS = [
+  { date: '2026-12-07', title: 'RadarIA diario — 2026-12-07', summary: '3 piezas sobre criptografía, medición del alineamiento y límites de escalado; ventana 6–7 de diciembre ampliada al 2 de diciembre por escasez de novedades estrictas.', url: 'informes/2026-12-07.html' },
   { date: '2026-12-06', title: 'RadarIA diario — 2026-12-06', summary: '3 piezas sobre criptografía poscuántica, asistentes proactivos y agentes gestionados en nube; ventana 5–6 de diciembre ampliada al 1 de diciembre por una novedad empresarial relevante.', url: 'informes/2026-12-06.html' },
   { date: '2026-12-05', title: 'RadarIA diario — 2026-12-05', summary: '2 piezas sobre conversación multimodal en tiempo real y agentes para curación de datos científicos y verificación de citas; ventana estricta del 4–5 de diciembre.', url: 'informes/2026-12-05.html' },
   { date: '2026-12-03', title: 'RadarIA diario — 2026-12-03', summary: '3 piezas sobre asistentes proactivos, despliegue empresarial de agentes y CellGemma para priorizar tratamientos en investigación oncológica; ventana estricta del 2–3 de diciembre.', url: 'informes/2026-12-03.html' },
