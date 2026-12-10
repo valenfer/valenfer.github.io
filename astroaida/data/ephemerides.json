@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-09T07:26:38.806860+00:00",
+  "fetched_at": "2026-12-10T11:01:24.393018+00:00",
   "status": "live",
-  "target_date": "2026-12-10",
+  "target_date": "2026-12-11",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,36 +10,16 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-10T00:00:00+01:00",
-    "end_local": "2026-12-11T12:00:00+01:00"
+    "start_local": "2026-12-11T00:00:00+01:00",
+    "end_local": "2026-12-12T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261210_08_100-in-the-sky-org-2543bed6a27a-2026-12-10",
+      "id": "20261211_12_100-in-the-sky-org-e5611322e375-2026-12-11",
       "type": "other",
-      "title_es": "Perihelio",
-      "title_translation_status": "deterministic",
-      "summary_es": "La Luna pasa por su punto más cercano al Sol, algo que ocurre cada mes en torno a la luna nueva.",
-      "start_local": "2026-12-10T10:08:36+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "No visible",
-        "reason": "Luna no observable: altitud 1.8°, Sol a 15.3°.",
-        "altitude_deg": 1.8,
-        "azimuth_deg": 127.5,
-        "sun_altitude_deg": 15.3
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261210_08_100"
-      }
-    },
-    {
-      "id": "20261211_12_100-in-the-sky-org-e5611322e375-2026-12-10",
-      "type": "other",
-      "title_es": "Saturno termina su movimiento retrógrado",
-      "title_translation_status": "translated",
-      "summary_es": "Saturno vuelve a su movimiento habitual hacia el este tras la oposición",
+      "title_es": "Saturn ends retrograde motion",
+      "title_translation_status": "unavailable",
+      "summary_es": "Saturn returns to its usual eastward motion after opposition",
       "start_local": "2026-12-11T01:00:15+01:00",
       "visibility": {
         "status": "visible",
@@ -55,11 +35,11 @@
       }
     },
     {
-      "id": "20261211_16_100-in-the-sky-org-d1d336bcaa45-2026-12-10",
+      "id": "20261211_16_100-in-the-sky-org-d1d336bcaa45-2026-12-11",
       "type": "other",
-      "title_es": "Ocultación lunar de Sigma Sagittarii",
-      "title_translation_status": "translated",
-      "summary_es": "La Luna pasará por delante de Sigma Sagittarii (Nunki), creando una ocultación lunar visible desde las Islas Marshall.",
+      "title_es": "Lunar occultation of Sigma Sagittarii",
+      "title_translation_status": "unavailable",
+      "summary_es": "The Moon will pass in front of Sigma Sagittarii (Nunki), creating a lunar occultation visible from Marshall Islands",
       "start_local": "2026-12-11T06:00:05+01:00",
       "visibility": {
         "status": "contextual",
@@ -72,11 +52,11 @@
       }
     },
     {
-      "id": "20261211_08_100-in-the-sky-org-f7b94e0183a9-2026-12-10",
+      "id": "20261211_08_100-in-the-sky-org-f7b94e0183a9-2026-12-11",
       "type": "other",
-      "title_es": "La Luna en el apogeo",
-      "title_translation_status": "translated",
-      "summary_es": "La Luna se aleja hasta el punto de su órbita más alejado de la Tierra, por lo que parece ligeramente más pequeña que en otros momentos del mes.",
+      "title_es": "The Moon at apogee",
+      "title_translation_status": "unavailable",
+      "summary_es": "The Moon recedes to its orbit's furthest point from the Earth, making it appear fractionally smaller than at other times of the month",
       "start_local": "2026-12-11T07:45:28+01:00",
       "visibility": {
         "status": "not_visible",
@@ -90,13 +70,50 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20261211_08_100"
       }
+    },
+    {
+      "id": "20270103_11_101-in-the-sky-org-a891637e0707-2026-12-11",
+      "type": "other",
+      "title_es": "Venus at highest altitude in morning sky",
+      "title_translation_status": "unavailable",
+      "summary_es": "Venus is bright and well placed in the dawn sky",
+      "start_local": "2026-12-11T19:21:26+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Venus está bajo el horizonte (altitud -42.2°).",
+        "altitude_deg": -42.2,
+        "azimuth_deg": 292.3,
+        "sun_altitude_deg": -14.0
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270103_11_101"
+      }
+    },
+    {
+      "id": "20261212_10_100-in-the-sky-org-f30bc3eb1c47-2026-12-11",
+      "type": "meteor_shower",
+      "title_es": "Lluvia de meteoros",
+      "title_translation_status": "deterministic",
+      "summary_es": "The σ-Hydrid meteor shower reaches its peak",
+      "start_local": "2026-12-12T10:55:27+01:00",
+      "visibility": {
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261212_10_100"
+      }
     }
   ],
   "weather": {
-    "cloud_cover": 0.0,
-    "visibility": 46420.0,
+    "cloud_cover": 6.285714285714286,
+    "visibility": 40640.0,
     "precipitation_probability": 0,
-    "temperature": 7.4
+    "temperature": 6.9
   },
   "sources": [
     {

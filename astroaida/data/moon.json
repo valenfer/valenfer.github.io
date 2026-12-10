@@ -1,12 +1,12 @@
 {
   "source": "AstronomyAPI + Astronomy Engine",
-  "fetched_at": "2026-12-09T07:26:30.501422+00:00",
+  "fetched_at": "2026-12-10T11:01:06.084789+00:00",
   "status": "live",
   "phase": "New Moon",
-  "phase_degrees": 2.989,
-  "illumination": 0.00068,
-  "distance_km": 405756.01692,
-  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/46e031eed982c95c6a0e9fc4739751ba3860b18782795d9930568311c2aa88de.png",
+  "phase_degrees": 15.489,
+  "illumination": 0.018158,
+  "distance_km": 404313.20636,
+  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/012b6520ae3d61d91f96c06576ecaa0c84c0e573b3fa20588ed7195c84961553.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,
