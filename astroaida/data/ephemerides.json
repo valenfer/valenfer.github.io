@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-10T11:01:24.393018+00:00",
+  "fetched_at": "2026-12-11T11:54:40.615736+00:00",
   "status": "live",
-  "target_date": "2026-12-11",
+  "target_date": "2026-12-12",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,93 +10,16 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-11T00:00:00+01:00",
-    "end_local": "2026-12-12T12:00:00+01:00"
+    "start_local": "2026-12-12T00:00:00+01:00",
+    "end_local": "2026-12-13T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261211_12_100-in-the-sky-org-e5611322e375-2026-12-11",
-      "type": "other",
-      "title_es": "Saturn ends retrograde motion",
-      "title_translation_status": "unavailable",
-      "summary_es": "Saturn returns to its usual eastward motion after opposition",
-      "start_local": "2026-12-11T01:00:15+01:00",
-      "visibility": {
-        "status": "visible",
-        "label": "Visible",
-        "reason": "Saturno observable sobre el horizonte en cielo nocturno.",
-        "altitude_deg": 19.8,
-        "azimuth_deg": 255.2,
-        "sun_altitude_deg": -75.0
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261211_12_100"
-      }
-    },
-    {
-      "id": "20261211_16_100-in-the-sky-org-d1d336bcaa45-2026-12-11",
-      "type": "other",
-      "title_es": "Lunar occultation of Sigma Sagittarii",
-      "title_translation_status": "unavailable",
-      "summary_es": "The Moon will pass in front of Sigma Sagittarii (Nunki), creating a lunar occultation visible from Marshall Islands",
-      "start_local": "2026-12-11T06:00:05+01:00",
-      "visibility": {
-        "status": "contextual",
-        "label": "Acontecimiento astronómico",
-        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261211_16_100"
-      }
-    },
-    {
-      "id": "20261211_08_100-in-the-sky-org-f7b94e0183a9-2026-12-11",
-      "type": "other",
-      "title_es": "The Moon at apogee",
-      "title_translation_status": "unavailable",
-      "summary_es": "The Moon recedes to its orbit's furthest point from the Earth, making it appear fractionally smaller than at other times of the month",
-      "start_local": "2026-12-11T07:45:28+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "Bajo el horizonte",
-        "reason": "Luna está bajo el horizonte (altitud -30.8°).",
-        "altitude_deg": -30.8,
-        "azimuth_deg": 100.9,
-        "sun_altitude_deg": -7.8
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261211_08_100"
-      }
-    },
-    {
-      "id": "20270103_11_101-in-the-sky-org-a891637e0707-2026-12-11",
-      "type": "other",
-      "title_es": "Venus at highest altitude in morning sky",
-      "title_translation_status": "unavailable",
-      "summary_es": "Venus is bright and well placed in the dawn sky",
-      "start_local": "2026-12-11T19:21:26+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "Bajo el horizonte",
-        "reason": "Venus está bajo el horizonte (altitud -42.2°).",
-        "altitude_deg": -42.2,
-        "azimuth_deg": 292.3,
-        "sun_altitude_deg": -14.0
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20270103_11_101"
-      }
-    },
-    {
-      "id": "20261212_10_100-in-the-sky-org-f30bc3eb1c47-2026-12-11",
+      "id": "20261212_10_100-in-the-sky-org-f30bc3eb1c47-2026-12-12",
       "type": "meteor_shower",
       "title_es": "Lluvia de meteoros",
       "title_translation_status": "deterministic",
-      "summary_es": "The σ-Hydrid meteor shower reaches its peak",
+      "summary_es": "La lluvia de meteoros σ-Hídridas alcanza su punto álgido",
       "start_local": "2026-12-12T10:55:27+01:00",
       "visibility": {
         "status": "contextual",
@@ -107,13 +30,70 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20261212_10_100"
       }
+    },
+    {
+      "id": "20261212_12_100-in-the-sky-org-c1d5b43a21d7-2026-12-12",
+      "type": "other",
+      "title_es": "Neptuno termina su movimiento retrógrado",
+      "title_translation_status": "translated",
+      "summary_es": "Neptuno vuelve a su movimiento habitual hacia el este tras la oposición",
+      "start_local": "2026-12-13T00:11:02+01:00",
+      "visibility": {
+        "status": "visible",
+        "label": "Visible",
+        "reason": "Neptuno observable sobre el horizonte en cielo nocturno.",
+        "altitude_deg": 22.0,
+        "azimuth_deg": 251.2,
+        "sun_altitude_deg": -69.6
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261212_12_100"
+      }
+    },
+    {
+      "id": "20261212_17_100-in-the-sky-org-f40795704aa6-2026-12-12",
+      "type": "other",
+      "title_es": "La Gran Nube de Magallanes está bien situada",
+      "title_translation_status": "translated",
+      "summary_es": "La compañera enana de la Vía Láctea, la Gran Nube de Magallanes (GNM; mag. 0,9), en la constelación de Dorado, culmina alrededor de la medianoche, hora local.",
+      "start_local": "2026-12-13T00:57:58+01:00",
+      "visibility": {
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261212_17_100"
+      }
+    },
+    {
+      "id": "20261213_12_100-in-the-sky-org-a4d03dcc5c62-2026-12-12",
+      "type": "other",
+      "title_es": "Júpiter entra en movimiento retrógrado",
+      "title_translation_status": "translated",
+      "summary_es": "Júpiter invierte su dirección de movimiento por el cielo",
+      "start_local": "2026-12-13T01:47:37+01:00",
+      "visibility": {
+        "status": "visible",
+        "label": "Visible",
+        "reason": "Júpiter observable sobre el horizonte en cielo nocturno.",
+        "altitude_deg": 30.3,
+        "azimuth_deg": 96.4,
+        "sun_altitude_deg": -74.3
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261213_12_100"
+      }
     }
   ],
   "weather": {
-    "cloud_cover": 6.285714285714286,
-    "visibility": 40640.0,
+    "cloud_cover": 17.333333333333332,
+    "visibility": 40420.0,
     "precipitation_probability": 0,
-    "temperature": 6.9
+    "temperature": 6.8
   },
   "sources": [
     {
