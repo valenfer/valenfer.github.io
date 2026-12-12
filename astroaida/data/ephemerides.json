@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-11T11:54:40.615736+00:00",
+  "fetched_at": "2026-12-12T12:05:58.644125+00:00",
   "status": "live",
-  "target_date": "2026-12-12",
+  "target_date": "2026-12-13",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,29 +10,12 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-12T00:00:00+01:00",
-    "end_local": "2026-12-13T12:00:00+01:00"
+    "start_local": "2026-12-13T00:00:00+01:00",
+    "end_local": "2026-12-14T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261212_10_100-in-the-sky-org-f30bc3eb1c47-2026-12-12",
-      "type": "meteor_shower",
-      "title_es": "Lluvia de meteoros",
-      "title_translation_status": "deterministic",
-      "summary_es": "La lluvia de meteoros σ-Hídridas alcanza su punto álgido",
-      "start_local": "2026-12-12T10:55:27+01:00",
-      "visibility": {
-        "status": "contextual",
-        "label": "Acontecimiento astronómico",
-        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261212_10_100"
-      }
-    },
-    {
-      "id": "20261212_12_100-in-the-sky-org-c1d5b43a21d7-2026-12-12",
+      "id": "20261212_12_100-in-the-sky-org-c1d5b43a21d7-2026-12-13",
       "type": "other",
       "title_es": "Neptuno termina su movimiento retrógrado",
       "title_translation_status": "translated",
@@ -52,11 +35,11 @@
       }
     },
     {
-      "id": "20261212_17_100-in-the-sky-org-f40795704aa6-2026-12-12",
+      "id": "20261212_17_100-in-the-sky-org-f40795704aa6-2026-12-13",
       "type": "other",
       "title_es": "La Gran Nube de Magallanes está bien situada",
       "title_translation_status": "translated",
-      "summary_es": "La compañera enana de la Vía Láctea, la Gran Nube de Magallanes (GNM; mag. 0,9), en la constelación de Dorado, culmina alrededor de la medianoche, hora local.",
+      "summary_es": "La galaxia enana compañera de la Vía Láctea, la Gran Nube de Magallanes (GNM; mag. 0,9), en la constelación de Dorado, culmina alrededor de la medianoche, hora local.",
       "start_local": "2026-12-13T00:57:58+01:00",
       "visibility": {
         "status": "contextual",
@@ -69,7 +52,7 @@
       }
     },
     {
-      "id": "20261213_12_100-in-the-sky-org-a4d03dcc5c62-2026-12-12",
+      "id": "20261213_12_100-in-the-sky-org-a4d03dcc5c62-2026-12-13",
       "type": "other",
       "title_es": "Júpiter entra en movimiento retrógrado",
       "title_translation_status": "translated",
@@ -87,13 +70,33 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20261213_12_100"
       }
+    },
+    {
+      "id": "20270103_11_101-in-the-sky-org-a891637e0707-2026-12-13",
+      "type": "other",
+      "title_es": "Venus en su punto más alto en el cielo matutino",
+      "title_translation_status": "translated",
+      "summary_es": "Venus brilla con intensidad y está bien situada en el cielo del amanecer.",
+      "start_local": "2026-12-13T19:21:26+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Venus está bajo el horizonte (altitud -42.7°).",
+        "altitude_deg": -42.7,
+        "azimuth_deg": 292.3,
+        "sun_altitude_deg": -13.9
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270103_11_101"
+      }
     }
   ],
   "weather": {
-    "cloud_cover": 17.333333333333332,
-    "visibility": 40420.0,
+    "cloud_cover": 2.4285714285714284,
+    "visibility": 46020.0,
     "precipitation_probability": 0,
-    "temperature": 6.8
+    "temperature": 7.6
   },
   "sources": [
     {
