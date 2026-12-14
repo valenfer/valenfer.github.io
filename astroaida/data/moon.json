@@ -1,12 +1,12 @@
 {
   "source": "AstronomyAPI + Astronomy Engine",
-  "fetched_at": "2026-12-13T09:53:23.242660+00:00",
+  "fetched_at": "2026-12-14T10:25:21.401480+00:00",
   "status": "live",
   "phase": "Waxing Crescent",
-  "phase_degrees": 47.355,
-  "illumination": 0.161275,
-  "distance_km": 405574.53608,
-  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/224c2e742fddef7be374057190e0590e7ba6af6fddff2cabb48a586c04c8edb1.png",
+  "phase_degrees": 58.462,
+  "illumination": 0.238464,
+  "distance_km": 403081.75802,
+  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/748f1598b3643be9b9b013236758c88652036a41a70915156b86048b6b6ef02b.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,
