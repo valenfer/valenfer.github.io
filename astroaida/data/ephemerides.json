@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-14T10:25:32.040349+00:00",
+  "fetched_at": "2026-12-15T16:22:40.524743+00:00",
   "status": "live",
-  "target_date": "2026-12-15",
+  "target_date": "2026-12-16",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,16 +10,16 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-15T00:00:00+01:00",
-    "end_local": "2026-12-16T12:00:00+01:00"
+    "start_local": "2026-12-16T00:00:00+01:00",
+    "end_local": "2026-12-17T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261215_17_100-in-the-sky-org-28e1173268cb-2026-12-15",
+      "id": "20261215_17_100-in-the-sky-org-28e1173268cb-2026-12-16",
       "type": "other",
-      "title_es": "The Running Man cluster is well placed",
-      "title_translation_status": "unavailable",
-      "summary_es": "The Running Man cluster NGC 1977 (mag 4.2) in Orion's sword culminates at around midnight local time",
+      "title_es": "El cúmulo del Corredor está bien situado",
+      "title_translation_status": "translated",
+      "summary_es": "El cúmulo del Corredor NGC 1977 (mag. 4,2) en la Espada de Orión culmina alrededor de la medianoche, hora local.",
       "start_local": "2026-12-16T00:57:48+01:00",
       "visibility": {
         "status": "contextual",
@@ -32,11 +32,11 @@
       }
     },
     {
-      "id": "20261215_17_101-in-the-sky-org-c82ad86fa4e0-2026-12-15",
+      "id": "20261215_17_101-in-the-sky-org-c82ad86fa4e0-2026-12-16",
       "type": "other",
-      "title_es": "The Orion Nebula is well placed",
-      "title_translation_status": "unavailable",
-      "summary_es": "The Orion Nebula (M42; mag 4.0) culminates at around midnight local time",
+      "title_es": "La nebulosa de Orión está bien situada",
+      "title_translation_status": "translated",
+      "summary_es": "La nebulosa de Orión (M42; magnitud 4,0) culmina alrededor de la medianoche, hora local.",
       "start_local": "2026-12-16T00:57:50+01:00",
       "visibility": {
         "status": "contextual",
@@ -49,11 +49,11 @@
       }
     },
     {
-      "id": "20261216_10_100-in-the-sky-org-2847b375bae6-2026-12-15",
+      "id": "20261216_10_100-in-the-sky-org-2847b375bae6-2026-12-16",
       "type": "meteor_shower",
       "title_es": "Lluvia de meteoros",
       "title_translation_status": "deterministic",
-      "summary_es": "The Comae Berenicid meteor shower reaches its peak",
+      "summary_es": "La lluvia de estrellas de las Berenícidas alcanza su punto álgido",
       "start_local": "2026-12-16T09:18:25+01:00",
       "visibility": {
         "status": "contextual",
@@ -64,13 +64,33 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20261216_10_100"
       }
+    },
+    {
+      "id": "20261217_08_100-in-the-sky-org-64874387ad72-2026-12-16",
+      "type": "lunar_phase",
+      "title_es": "Cuarto creciente",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna alcanza la fase de cuarto creciente: aparece alta en el cielo al atardecer y permanece visible hasta aproximadamente la medianoche.",
+      "start_local": "2026-12-17T06:43:20+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -51.4°).",
+        "altitude_deg": -51.4,
+        "azimuth_deg": 345.9,
+        "sun_altitude_deg": -20.4
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261217_08_100"
+      }
     }
   ],
   "weather": {
-    "cloud_cover": 8.666666666666666,
-    "visibility": 45760.0,
-    "precipitation_probability": 0,
-    "temperature": 8.8
+    "cloud_cover": 52.23809523809524,
+    "visibility": 40000.0,
+    "precipitation_probability": 95,
+    "temperature": 11.0
   },
   "sources": [
     {
