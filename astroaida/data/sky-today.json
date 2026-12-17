@@ -1,89 +1,89 @@
 {
   "source": "AstronomyAPI",
-  "fetched_at": "2026-12-16T10:03:44.622861+00:00",
+  "fetched_at": "2026-12-17T02:58:41.720729+00:00",
   "status": "live",
   "bodies": [
     {
       "name": "Sun",
-      "altitude": 21.41,
-      "azimuth": 146.5,
+      "altitude": -53.16,
+      "azimuth": 78.89,
       "constellation": "Ophiuchus",
-      "distance_km": 147231538.57383,
-      "magnitude": -26.77672
+      "distance_km": 147228617.96552,
+      "magnitude": -26.77687
     },
     {
       "name": "Moon",
-      "altitude": -22.98,
-      "azimuth": 77.2,
-      "constellation": "Aquarius",
-      "distance_km": 396758.61559,
-      "magnitude": -9.7303,
+      "altitude": -31.79,
+      "azimuth": 297.86,
+      "constellation": "Pisces",
+      "distance_km": 393959.04406,
+      "magnitude": -10.07283,
       "phase": "Waxing Crescent",
-      "illumination": 0.039
+      "illumination": 0.034
     },
     {
       "name": "Mercury",
-      "altitude": 25.56,
-      "azimuth": 155.25,
+      "altitude": -45.56,
+      "azimuth": 85.51,
       "constellation": "Ophiuchus",
-      "distance_km": 209897182.80271,
-      "magnitude": -0.74507
+      "distance_km": 210604272.84051,
+      "magnitude": -0.76174
     },
     {
       "name": "Venus",
-      "altitude": 39.54,
-      "azimuth": 195.74,
+      "altitude": -9.66,
+      "azimuth": 97.22,
       "constellation": "Libra",
-      "distance_km": 80210935.29138,
-      "magnitude": -4.75036
+      "distance_km": 80995926.24679,
+      "magnitude": -4.74375
     },
     {
       "name": "Mars",
-      "altitude": 22.64,
-      "azimuth": 267.42,
+      "altitude": 49.02,
+      "azimuth": 119.77,
       "constellation": "Leo",
-      "distance_km": 156083725.6276,
-      "magnitude": 0.2011
+      "distance_km": 155176309.8064,
+      "magnitude": 0.187
     },
     {
       "name": "Jupiter",
-      "altitude": 15.65,
-      "azimuth": 275.04,
+      "altitude": 57.1,
+      "azimuth": 130.28,
       "constellation": "Leo",
-      "distance_km": 718933196.08336,
-      "magnitude": -2.31011
+      "distance_km": 717462982.96768,
+      "magnitude": -2.31478
     },
     {
       "name": "Saturn",
-      "altitude": -35.41,
-      "azimuth": 54.98,
+      "altitude": -19.32,
+      "azimuth": 287.18,
       "constellation": "Cetus",
-      "distance_km": 1366179089.82301,
-      "magnitude": 0.66386
+      "distance_km": 1367879473.51415,
+      "magnitude": 0.667
     },
     {
       "name": "Uranus",
-      "altitude": -30.7,
-      "azimuth": 348.07,
+      "altitude": 33.06,
+      "azimuth": 271.76,
       "constellation": "Taurus",
-      "distance_km": 2768792410.72613,
-      "magnitude": 5.59163
+      "distance_km": 2769454971.35695,
+      "magnitude": 5.59223
     },
     {
       "name": "Neptune",
-      "altitude": -32.23,
-      "azimuth": 61.76,
+      "altitude": -25.05,
+      "azimuth": 290.46,
       "constellation": "Pisces",
-      "distance_km": 4448335489.54058,
-      "magnitude": 7.87325
+      "distance_km": 4450150679.13163,
+      "magnitude": 7.87413
     },
     {
       "name": "Pluto",
-      "altitude": -4.09,
-      "azimuth": 116.02,
+      "altitude": -75.67,
+      "azimuth": 348.56,
       "constellation": "Capricornus",
-      "distance_km": 5447457837.27589,
-      "magnitude": 14.60802
+      "distance_km": 5448687580.55193,
+      "magnitude": 14.60794
     }
   ],
   "observer": {

@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-16T10:03:50.626119+00:00",
+  "fetched_at": "2026-12-17T02:58:47.217015+00:00",
   "status": "live",
-  "target_date": "2026-12-17",
+  "target_date": "2026-12-18",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,36 +10,16 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-17T00:00:00+01:00",
-    "end_local": "2026-12-18T12:00:00+01:00"
+    "start_local": "2026-12-18T00:00:00+01:00",
+    "end_local": "2026-12-19T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261217_08_100-in-the-sky-org-64874387ad72-2026-12-17",
-      "type": "lunar_phase",
-      "title_es": "Cuarto creciente",
-      "title_translation_status": "deterministic",
-      "summary_es": "La Luna alcanza la fase de cuarto creciente: aparece alta en el cielo al atardecer y permanece visible hasta aproximadamente la medianoche.",
-      "start_local": "2026-12-17T06:43:20+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "Bajo el horizonte",
-        "reason": "Luna está bajo el horizonte (altitud -51.4°).",
-        "altitude_deg": -51.4,
-        "azimuth_deg": 345.9,
-        "sun_altitude_deg": -20.4
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261217_08_100"
-      }
-    },
-    {
-      "id": "20261218_15_100-in-the-sky-org-0ab6928840ed-2026-12-17",
+      "id": "20261218_15_100-in-the-sky-org-0ab6928840ed-2026-12-18",
       "type": "other",
-      "title_es": "Gran aproximación de la Luna y Saturno",
-      "title_translation_status": "translated",
-      "summary_es": "La Luna y Saturno pasan cerca el uno del otro",
+      "title_es": "Close approach of the Moon and Saturn",
+      "title_translation_status": "unavailable",
+      "summary_es": "The Moon and Saturn pass close to each other",
       "start_local": "2026-12-18T05:37:48+01:00",
       "visibility": {
         "status": "not_visible",
@@ -55,11 +35,11 @@
       }
     },
     {
-      "id": "20261218_20_100-in-the-sky-org-ce986deb50bd-2026-12-17",
+      "id": "20261218_20_100-in-the-sky-org-ce986deb50bd-2026-12-18",
       "type": "conjunction",
       "title_es": "Conjunción",
       "title_translation_status": "deterministic",
-      "summary_es": "La Luna y Saturno comparten la misma ascensión recta, con una separación de 6°54'.",
+      "summary_es": "The Moon and Saturn share the same right ascension, at a separation of 6&deg;54&#39;",
       "start_local": "2026-12-18T11:18:41+01:00",
       "visibility": {
         "status": "not_visible",
@@ -76,10 +56,10 @@
     }
   ],
   "weather": {
-    "cloud_cover": 65.77272727272727,
-    "visibility": 36480.0,
-    "precipitation_probability": 95,
-    "temperature": 11.0
+    "cloud_cover": 80.04347826086956,
+    "visibility": 32880.0,
+    "precipitation_probability": 28,
+    "temperature": 12.8
   },
   "sources": [
     {
