@@ -1,12 +1,12 @@
 {
   "source": "AstronomyAPI + Astronomy Engine",
-  "fetched_at": "2026-12-17T02:58:41.721153+00:00",
+  "fetched_at": "2026-12-18T01:55:12.241674+00:00",
   "status": "live",
   "phase": "First Quarter",
-  "phase_degrees": 88.663,
-  "illumination": 0.488337,
-  "distance_km": 393959.04406,
-  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/adb1dd56b50cbed336dc58e939902a8201c9dbed7a57e39c339884aebb97c975.png",
+  "phase_degrees": 99.962,
+  "illumination": 0.586501,
+  "distance_km": 386022.63623,
+  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/7fc66589e75890bfd75cdede522c76ff3ec24fa9b398a3f5bb46b115d3230648.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,
