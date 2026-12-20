@@ -1,12 +1,12 @@
 {
   "source": "AstronomyAPI + Astronomy Engine",
-  "fetched_at": "2026-12-19T01:51:34.189741+00:00",
+  "fetched_at": "2026-12-20T01:39:32.679475+00:00",
   "status": "live",
-  "phase": "First Quarter",
-  "phase_degrees": 112.186,
-  "illumination": 0.688807,
-  "distance_km": 378343.36249,
-  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/2888ecfc20be64a781e51e8524f95b7cfe5157c039cdc97d1e2cde42e652ff63.png",
+  "phase": "Waxing Gibbous",
+  "phase_degrees": 124.824,
+  "illumination": 0.785532,
+  "distance_km": 370450.5064,
+  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/ef4911ade20934fa02c999801e74f0b25483faba95bd9c26c2f02ce7821473b3.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,
