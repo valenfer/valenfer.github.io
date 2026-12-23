@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-22T03:40:18.767354+00:00",
+  "fetched_at": "2026-12-23T03:02:44.102167+00:00",
   "status": "live",
-  "target_date": "2026-12-23",
+  "target_date": "2026-12-24",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,53 +10,16 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-23T00:00:00+01:00",
-    "end_local": "2026-12-24T12:00:00+01:00"
+    "start_local": "2026-12-24T00:00:00+01:00",
+    "end_local": "2026-12-25T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261223_16_100-in-the-sky-org-f84821592eed-2026-12-23",
-      "type": "other",
-      "title_es": "Ocultación lunar de Beta Tauri",
-      "title_translation_status": "translated",
-      "summary_es": "La Luna pasará por delante de Beta Tauri (Elnath), creando una ocultación lunar visible desde países y territorios como Nueva Zelanda, Fiyi, Tonga y Niue, entre otros.",
-      "start_local": "2026-12-23T11:50:14+01:00",
-      "visibility": {
-        "status": "contextual",
-        "label": "Acontecimiento astronómico",
-        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261223_16_100"
-      }
-    },
-    {
-      "id": "20261223_08_100-in-the-sky-org-22892495a563-2026-12-23",
-      "type": "other",
-      "title_es": "Afelio",
-      "title_translation_status": "deterministic",
-      "summary_es": "La Luna pasa por su punto más alejado del Sol, algo que ocurre cada mes en torno a la luna llena.",
-      "start_local": "2026-12-23T15:36:07+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "Bajo el horizonte",
-        "reason": "Luna está bajo el horizonte (altitud -15.2°).",
-        "altitude_deg": -15.2,
-        "azimuth_deg": 36.5,
-        "sun_altitude_deg": 21.6
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261223_08_100"
-      }
-    },
-    {
-      "id": "20261224_08_100-in-the-sky-org-26426739cdee-2026-12-23",
+      "id": "20261224_08_100-in-the-sky-org-26426739cdee-2026-12-24",
       "type": "lunar_phase",
       "title_es": "Luna llena",
       "title_translation_status": "deterministic",
-      "summary_es": "La Luna alcanza su fase llena y es visible durante gran parte de la noche.",
+      "summary_es": "The Moon reaches full phase and is visible for much of the night",
       "start_local": "2026-12-24T02:28:13+01:00",
       "visibility": {
         "status": "visible",
@@ -72,11 +35,11 @@
       }
     },
     {
-      "id": "20261224_11_100-in-the-sky-org-42f4b0b9efac-2026-12-23",
+      "id": "20261224_11_100-in-the-sky-org-42f4b0b9efac-2026-12-24",
       "type": "other",
       "title_es": "Afelio",
       "title_translation_status": "deterministic",
-      "summary_es": "Mercurio pasa por el punto de su órbita más alejado del Sol",
+      "summary_es": "Mercury passes the furthest point along its orbit from the Sun",
       "start_local": "2026-12-24T09:02:54+01:00",
       "visibility": {
         "status": "not_visible",
@@ -92,11 +55,11 @@
       }
     },
     {
-      "id": "20261224_08_101-in-the-sky-org-0187fac19f46-2026-12-23",
+      "id": "20261224_08_101-in-the-sky-org-0187fac19f46-2026-12-24",
       "type": "other",
-      "title_es": "La Luna en perigeo",
-      "title_translation_status": "translated",
-      "summary_es": "La Luna se acerca mensualmente a su punto más cercano a la Tierra, por lo que parece más grande que en otros momentos del mes, aunque solo muy ligeramente.",
+      "title_es": "The Moon at perigee",
+      "title_translation_status": "unavailable",
+      "summary_es": "The Moon makes its monthly closest approach to the Earth, appearing larger than at other times of the month &ndash; though only very fractionally",
       "start_local": "2026-12-24T09:31:25+01:00",
       "visibility": {
         "status": "not_visible",
@@ -113,10 +76,10 @@
     }
   ],
   "weather": {
-    "cloud_cover": 25.347826086956523,
-    "visibility": 43540.0,
+    "cloud_cover": 1.3478260869565217,
+    "visibility": 43660.0,
     "precipitation_probability": 0,
-    "temperature": 9.4
+    "temperature": 9.5
   },
   "sources": [
     {
