@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-23T03:02:44.102167+00:00",
+  "fetched_at": "2026-12-24T03:00:44.845129+00:00",
   "status": "live",
-  "target_date": "2026-12-24",
+  "target_date": "2026-12-25",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,76 +10,56 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-24T00:00:00+01:00",
-    "end_local": "2026-12-25T12:00:00+01:00"
+    "start_local": "2026-12-25T00:00:00+01:00",
+    "end_local": "2026-12-26T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261224_08_100-in-the-sky-org-26426739cdee-2026-12-24",
-      "type": "lunar_phase",
-      "title_es": "Luna llena",
-      "title_translation_status": "deterministic",
-      "summary_es": "The Moon reaches full phase and is visible for much of the night",
-      "start_local": "2026-12-24T02:28:13+01:00",
-      "visibility": {
-        "status": "visible",
-        "label": "Visible",
-        "reason": "Luna observable sobre el horizonte en cielo nocturno.",
-        "altitude_deg": 72.8,
-        "azimuth_deg": 238.2,
-        "sun_altitude_deg": -70.1
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261224_08_100"
-      }
-    },
-    {
-      "id": "20261224_11_100-in-the-sky-org-42f4b0b9efac-2026-12-24",
+      "id": "20261225_11_100-in-the-sky-org-3cb492547adb-2026-12-25",
       "type": "other",
-      "title_es": "Afelio",
+      "title_es": "Perihelio",
       "title_translation_status": "deterministic",
-      "summary_es": "Mercury passes the furthest point along its orbit from the Sun",
-      "start_local": "2026-12-24T09:02:54+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "No visible",
-        "reason": "Mercurio no observable: altitud 6.5°, Sol a 4.0°.",
-        "altitude_deg": 6.5,
-        "azimuth_deg": 127.6,
-        "sun_altitude_deg": 4.0
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261224_11_100"
-      }
-    },
-    {
-      "id": "20261224_08_101-in-the-sky-org-0187fac19f46-2026-12-24",
-      "type": "other",
-      "title_es": "The Moon at perigee",
-      "title_translation_status": "unavailable",
-      "summary_es": "The Moon makes its monthly closest approach to the Earth, appearing larger than at other times of the month &ndash; though only very fractionally",
-      "start_local": "2026-12-24T09:31:25+01:00",
+      "summary_es": "Venus pasa por su punto más cercano al Sol",
+      "start_local": "2026-12-25T19:12:22+01:00",
       "visibility": {
         "status": "not_visible",
         "label": "Bajo el horizonte",
-        "reason": "Luna está bajo el horizonte (altitud -3.2°).",
-        "altitude_deg": -3.2,
-        "azimuth_deg": 307.4,
-        "sun_altitude_deg": 8.5
+        "reason": "Venus está bajo el horizonte (altitud -43.8°).",
+        "altitude_deg": -43.8,
+        "azimuth_deg": 288.7,
+        "sun_altitude_deg": -11.2
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261224_08_101"
+        "url": "https://in-the-sky.org/news.php?id=20261225_11_100"
+      }
+    },
+    {
+      "id": "20261226_15_100-in-the-sky-org-d4006d08e35b-2026-12-25",
+      "type": "other",
+      "title_es": "Acercamiento de la Luna y M44",
+      "title_translation_status": "translated",
+      "summary_es": "La Luna y M44 pasan cerca una de la otra",
+      "start_local": "2026-12-26T10:33:44+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "No visible",
+        "reason": "Luna no observable: altitud 2.1°, Sol a 17.3°.",
+        "altitude_deg": 2.1,
+        "azimuth_deg": 292.6,
+        "sun_altitude_deg": 17.3
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261226_15_100"
       }
     }
   ],
   "weather": {
-    "cloud_cover": 1.3478260869565217,
-    "visibility": 43660.0,
+    "cloud_cover": 0.21739130434782608,
+    "visibility": 46420.0,
     "precipitation_probability": 0,
-    "temperature": 9.5
+    "temperature": 8.5
   },
   "sources": [
     {
