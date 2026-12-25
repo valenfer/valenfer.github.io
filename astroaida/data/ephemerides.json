@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-24T03:00:44.845129+00:00",
+  "fetched_at": "2026-12-25T02:53:33.651895+00:00",
   "status": "live",
-  "target_date": "2026-12-25",
+  "target_date": "2026-12-26",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,32 +10,12 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-25T00:00:00+01:00",
-    "end_local": "2026-12-26T12:00:00+01:00"
+    "start_local": "2026-12-26T00:00:00+01:00",
+    "end_local": "2026-12-27T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261225_11_100-in-the-sky-org-3cb492547adb-2026-12-25",
-      "type": "other",
-      "title_es": "Perihelio",
-      "title_translation_status": "deterministic",
-      "summary_es": "Venus pasa por su punto más cercano al Sol",
-      "start_local": "2026-12-25T19:12:22+01:00",
-      "visibility": {
-        "status": "not_visible",
-        "label": "Bajo el horizonte",
-        "reason": "Venus está bajo el horizonte (altitud -43.8°).",
-        "altitude_deg": -43.8,
-        "azimuth_deg": 288.7,
-        "sun_altitude_deg": -11.2
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261225_11_100"
-      }
-    },
-    {
-      "id": "20261226_15_100-in-the-sky-org-d4006d08e35b-2026-12-25",
+      "id": "20261226_15_100-in-the-sky-org-d4006d08e35b-2026-12-26",
       "type": "other",
       "title_es": "Acercamiento de la Luna y M44",
       "title_translation_status": "translated",
@@ -56,10 +36,10 @@
     }
   ],
   "weather": {
-    "cloud_cover": 0.21739130434782608,
-    "visibility": 46420.0,
+    "cloud_cover": 4.956521739130435,
+    "visibility": 43800.0,
     "precipitation_probability": 0,
-    "temperature": 8.5
+    "temperature": 7.9
   },
   "sources": [
     {
