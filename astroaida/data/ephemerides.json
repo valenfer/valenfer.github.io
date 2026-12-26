@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-25T02:53:33.651895+00:00",
+  "fetched_at": "2026-12-26T02:44:07.259071+00:00",
   "status": "live",
-  "target_date": "2026-12-26",
+  "target_date": "2026-12-27",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,36 +10,56 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-26T00:00:00+01:00",
-    "end_local": "2026-12-27T12:00:00+01:00"
+    "start_local": "2026-12-27T00:00:00+01:00",
+    "end_local": "2026-12-28T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261226_15_100-in-the-sky-org-d4006d08e35b-2026-12-26",
+      "id": "20261227_15_100-in-the-sky-org-0e1275e04072-2026-12-27",
       "type": "other",
-      "title_es": "Acercamiento de la Luna y M44",
+      "title_es": "Gran aproximación de la Luna y Júpiter",
       "title_translation_status": "translated",
-      "summary_es": "La Luna y M44 pasan cerca una de la otra",
-      "start_local": "2026-12-26T10:33:44+01:00",
+      "summary_es": "La Luna y Júpiter pasan cerca el uno del otro",
+      "start_local": "2026-12-27T17:25:48+01:00",
       "visibility": {
         "status": "not_visible",
-        "label": "No visible",
-        "reason": "Luna no observable: altitud 2.1°, Sol a 17.3°.",
-        "altitude_deg": 2.1,
-        "azimuth_deg": 292.6,
-        "sun_altitude_deg": 17.3
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -40.2°).",
+        "altitude_deg": -40.2,
+        "azimuth_deg": 10.2,
+        "sun_altitude_deg": 7.2
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261226_15_100"
+        "url": "https://in-the-sky.org/news.php?id=20261227_15_100"
+      }
+    },
+    {
+      "id": "20261227_20_100-in-the-sky-org-dad6e48e5409-2026-12-27",
+      "type": "conjunction",
+      "title_es": "Conjunción",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna y Júpiter comparten la misma ascensión recta, con una separación de 1°31'.",
+      "start_local": "2026-12-27T18:29:55+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -36.4°).",
+        "altitude_deg": -36.4,
+        "azimuth_deg": 28.8,
+        "sun_altitude_deg": -3.2
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261227_20_100"
       }
     }
   ],
   "weather": {
-    "cloud_cover": 4.956521739130435,
-    "visibility": 43800.0,
+    "cloud_cover": 4.608695652173913,
+    "visibility": 43900.0,
     "precipitation_probability": 0,
-    "temperature": 7.9
+    "temperature": 8.1
   },
   "sources": [
     {

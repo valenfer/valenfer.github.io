@@ -1,12 +1,12 @@
 {
   "source": "AstronomyAPI + Astronomy Engine",
-  "fetched_at": "2026-12-25T02:53:30.518611+00:00",
+  "fetched_at": "2026-12-26T02:44:02.986668+00:00",
   "status": "live",
-  "phase": "Full Moon",
-  "phase_degrees": 195.113,
-  "illumination": 0.982708,
-  "distance_km": 351303.27064,
-  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/d996fafb6229da1c02a9ca68a76f756a217c74a48cccf6c00b1a7dffaf33c0de.png",
+  "phase": "Waning Gibbous",
+  "phase_degrees": 209.127,
+  "illumination": 0.93677,
+  "distance_km": 353563.08665,
+  "image_url": "https://widgets.astronomyapi.com/moon-phase/generated/6334ecf774a5f74120c540523aed4e9ad30b04a4c25d7dbda22c038d31d0b92e.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,
