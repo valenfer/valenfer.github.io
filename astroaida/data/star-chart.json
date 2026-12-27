@@ -1,8 +1,8 @@
 {
   "source": "AstronomyAPI",
-  "fetched_at": "2026-12-26T02:44:02.986948+00:00",
+  "fetched_at": "2026-12-27T02:12:17.337334+00:00",
   "status": "live",
-  "image_url": "https://widgets.astronomyapi.com/star-chart/generated/fbc2c93fd2472683210c66e728ebcef96783c7faf06a8965ad34afafaa6d7ea8.png",
+  "image_url": "https://widgets.astronomyapi.com/star-chart/generated/ed70ccd34793e2b30ddb74bbcab74927900b250f56a87dda6f748ff7ba842631.png",
   "observer": {
     "latitude": 37.38283,
     "longitude": -5.97317,

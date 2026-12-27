@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-26T02:44:07.259071+00:00",
+  "fetched_at": "2026-12-27T02:12:24.715557+00:00",
   "status": "live",
-  "target_date": "2026-12-27",
+  "target_date": "2026-12-28",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,56 +10,73 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-27T00:00:00+01:00",
-    "end_local": "2026-12-28T12:00:00+01:00"
+    "start_local": "2026-12-28T00:00:00+01:00",
+    "end_local": "2026-12-29T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261227_15_100-in-the-sky-org-0e1275e04072-2026-12-27",
+      "id": "20261228_15_100-in-the-sky-org-4ef9b6ba76e7-2026-12-28",
       "type": "other",
-      "title_es": "Gran aproximación de la Luna y Júpiter",
+      "title_es": "Gran aproximación de la Luna y Marte",
       "title_translation_status": "translated",
-      "summary_es": "La Luna y Júpiter pasan cerca el uno del otro",
-      "start_local": "2026-12-27T17:25:48+01:00",
+      "summary_es": "La Luna y Marte pasan cerca el uno del otro",
+      "start_local": "2026-12-28T14:29:04+01:00",
       "visibility": {
         "status": "not_visible",
         "label": "Bajo el horizonte",
-        "reason": "Luna está bajo el horizonte (altitud -40.2°).",
-        "altitude_deg": -40.2,
-        "azimuth_deg": 10.2,
-        "sun_altitude_deg": 7.2
+        "reason": "Luna está bajo el horizonte (altitud -28.5°).",
+        "altitude_deg": -28.5,
+        "azimuth_deg": 305.1,
+        "sun_altitude_deg": 27.6
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261227_15_100"
+        "url": "https://in-the-sky.org/news.php?id=20261228_15_100"
       }
     },
     {
-      "id": "20261227_20_100-in-the-sky-org-dad6e48e5409-2026-12-27",
+      "id": "20261228_20_100-in-the-sky-org-1869f127bc7f-2026-12-28",
       "type": "conjunction",
       "title_es": "Conjunción",
       "title_translation_status": "deterministic",
-      "summary_es": "La Luna y Júpiter comparten la misma ascensión recta, con una separación de 1°31'.",
-      "start_local": "2026-12-27T18:29:55+01:00",
+      "summary_es": "La Luna y Marte comparten la misma ascensión recta, con una separación de 5°19'.",
+      "start_local": "2026-12-28T18:43:35+01:00",
       "visibility": {
         "status": "not_visible",
         "label": "Bajo el horizonte",
-        "reason": "Luna está bajo el horizonte (altitud -36.4°).",
-        "altitude_deg": -36.4,
-        "azimuth_deg": 28.8,
-        "sun_altitude_deg": -3.2
+        "reason": "Luna está bajo el horizonte (altitud -45.2°).",
+        "altitude_deg": -45.2,
+        "azimuth_deg": 21.2,
+        "sun_altitude_deg": -5.5
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261227_20_100"
+        "url": "https://in-the-sky.org/news.php?id=20261228_20_100"
+      }
+    },
+    {
+      "id": "20261228_17_100-in-the-sky-org-1409a5bbdb66-2026-12-28",
+      "type": "other",
+      "title_es": "El cúmulo NGC 2232 está bien situado",
+      "title_translation_status": "translated",
+      "summary_es": "El cúmulo estelar abierto NGC 2232 (mag. 4,2) en Monoceros culmina alrededor de la medianoche, hora local.",
+      "start_local": "2026-12-29T00:59:17+01:00",
+      "visibility": {
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261228_17_100"
       }
     }
   ],
   "weather": {
-    "cloud_cover": 4.608695652173913,
-    "visibility": 43900.0,
+    "cloud_cover": 28.434782608695652,
+    "visibility": 43960.0,
     "precipitation_probability": 0,
-    "temperature": 8.1
+    "temperature": 8.3
   },
   "sources": [
     {
