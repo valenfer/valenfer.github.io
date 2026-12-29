@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-28T02:38:07.224529+00:00",
+  "fetched_at": "2026-12-29T04:32:38.831091+00:00",
   "status": "live",
-  "target_date": "2026-12-29",
+  "target_date": "2026-12-30",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,29 +10,12 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-29T00:00:00+01:00",
-    "end_local": "2026-12-30T12:00:00+01:00"
+    "start_local": "2026-12-30T00:00:00+01:00",
+    "end_local": "2026-12-31T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20261228_17_100-in-the-sky-org-1409a5bbdb66-2026-12-29",
-      "type": "other",
-      "title_es": "El cúmulo NGC 2232 está bien situado",
-      "title_translation_status": "translated",
-      "summary_es": "El cúmulo estelar abierto NGC 2232 (mag. 4,2) en Monoceros culmina alrededor de la medianoche, hora local.",
-      "start_local": "2026-12-29T00:59:17+01:00",
-      "visibility": {
-        "status": "contextual",
-        "label": "Acontecimiento astronómico",
-        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
-      },
-      "source": {
-        "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20261228_17_100"
-      }
-    },
-    {
-      "id": "20261229_17_100-in-the-sky-org-91fad2310a76-2026-12-29",
+      "id": "20261229_17_100-in-the-sky-org-91fad2310a76-2026-12-30",
       "type": "other",
       "title_es": "La Nebulosa de la Roseta está bien situada",
       "title_translation_status": "translated",
@@ -47,13 +30,33 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20261229_17_100"
       }
+    },
+    {
+      "id": "20261230_08_100-in-the-sky-org-e1dd7f9c50b5-2026-12-30",
+      "type": "lunar_phase",
+      "title_es": "Cuarto menguante",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna alcanza la fase de cuarto menguante: sale por el este alrededor de la medianoche y se ve alta en el cielo al amanecer.",
+      "start_local": "2026-12-30T20:00:06+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -58.3°).",
+        "altitude_deg": -58.3,
+        "azimuth_deg": 21.8,
+        "sun_altitude_deg": -19.7
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20261230_08_100"
+      }
     }
   ],
   "weather": {
-    "cloud_cover": 72.43478260869566,
-    "visibility": 44060.0,
-    "precipitation_probability": 0,
-    "temperature": 8.6
+    "cloud_cover": 85.82608695652173,
+    "visibility": 37520.0,
+    "precipitation_probability": 3,
+    "temperature": 9.6
   },
   "sources": [
     {
