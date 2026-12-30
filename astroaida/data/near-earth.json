@@ -1,8 +1,32 @@
 {
   "source": "NASA NeoWs",
-  "fetched_at": "2026-12-29T04:32:34.938679+00:00",
+  "fetched_at": "2026-12-30T03:13:19.403303+00:00",
   "status": "live",
   "asteroids": [
+    {
+      "date": "2026-12-30",
+      "name": "5693 (1993 EA)",
+      "estimated_diameter_km": {
+        "min": 1.1709948272,
+        "max": 2.6184240349
+      },
+      "miss_distance_km": 7939188,
+      "velocity_km_s": 17.2193642306,
+      "hazardous": true,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2005693"
+    },
+    {
+      "date": "2026-12-30",
+      "name": "(2016 AG65)",
+      "estimated_diameter_km": {
+        "min": 0.0555334912,
+        "max": 0.1241766613
+      },
+      "miss_distance_km": 43982562,
+      "velocity_km_s": 3.2756607195,
+      "hazardous": false,
+      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3739390"
+    },
     {
       "date": "2026-12-29",
       "name": "(2004 EU22)",
@@ -314,102 +338,6 @@
       "velocity_km_s": 2.8281324803,
       "hazardous": false,
       "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3972413"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "208023 (1999 AQ10)",
-      "estimated_diameter_km": {
-        "min": 0.208235599,
-        "max": 0.4656289548
-      },
-      "miss_distance_km": 29642575,
-      "velocity_km_s": 6.2520160999,
-      "hazardous": true,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=2208023"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2003 YR1)",
-      "estimated_diameter_km": {
-        "min": 0.096506147,
-        "max": 0.2157943048
-      },
-      "miss_distance_km": 14178409,
-      "velocity_km_s": 17.6538277735,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3170242"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2013 DU)",
-      "estimated_diameter_km": {
-        "min": 0.0443154309,
-        "max": 0.099092316
-      },
-      "miss_distance_km": 33116482,
-      "velocity_km_s": 12.1199342376,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3627105"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2014 MR67)",
-      "estimated_diameter_km": {
-        "min": 0.0732073989,
-        "max": 0.1636967205
-      },
-      "miss_distance_km": 55888049,
-      "velocity_km_s": 13.3611038519,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3674825"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2016 LC2)",
-      "estimated_diameter_km": {
-        "min": 0.1165614595,
-        "max": 0.2606393469
-      },
-      "miss_distance_km": 35156884,
-      "velocity_km_s": 13.2469175401,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3753714"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2016 SH35)",
-      "estimated_diameter_km": {
-        "min": 0.0278326768,
-        "max": 0.0622357573
-      },
-      "miss_distance_km": 73128324,
-      "velocity_km_s": 6.0645812517,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3760059"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2018 YA3)",
-      "estimated_diameter_km": {
-        "min": 0.0722029558,
-        "max": 0.1614507173
-      },
-      "miss_distance_km": 53657895,
-      "velocity_km_s": 5.4057850582,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3837543"
-    },
-    {
-      "date": "2026-12-23",
-      "name": "(2019 WD)",
-      "estimated_diameter_km": {
-        "min": 0.0146067964,
-        "max": 0.0326617897
-      },
-      "miss_distance_km": 54766873,
-      "velocity_km_s": 20.0437238896,
-      "hazardous": false,
-      "nasa_url": "https://ssd.jpl.nasa.gov/tools/sbdb_lookup.html#/?sstr=3893230"
     },
     {
       "date": "2026-12-24",
