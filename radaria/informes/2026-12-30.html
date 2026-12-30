@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RadarIA diario — 2026-12-30</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<main class="report-shell">
+  <header class="hero">
+    <p class="eyebrow">RadarIA · 30 de diciembre de 2026</p>
+    <h1>Agentes que investigan, defensas que se vuelven operativas</h1>
+    <p class="subtitle">Ventana investigada: 23–30 de diciembre de 2026, ampliada hasta siete días por escasez de novedades estrictamente nuevas y deduplicada frente al informe del 29 de diciembre.</p>
+    <p class="method">Metodología: revisión del cuerpo de publicaciones oficiales de Google/DeepMind, Anthropic y OpenAI; prioridad a fuentes primarias y papers enlazados. Las cifras se mantienen tal como las presenta cada fuente.</p>
+  </header>
+
+  <section class="summary-card">
+    <h2>Resumen ejecutivo</h2>
+    <p>La señal dominante de esta edición es que la IA está dejando de ser solo un acelerador de tareas aisladas: empieza a operar como infraestructura de investigación y como superficie de seguridad que necesita controles en tiempo real. Anthropic publica métricas de automatización interna; Google combina incidentes reales con supervisión activa de agentes; y OpenAI muestra resultados científicos donde el cuello de botella se desplaza hacia la validación humana.</p>
+  </section>
+
+  <section class="cards">
+    <article class="news-card">
+      <span class="badge badge-informe">Informe</span>
+      <h2>How AI is changing AI research</h2>
+      <p class="meta">Anthropic · 21 de diciembre de 2026</p>
+      <p><strong>Por qué importa:</strong> Anthropic comunica que la automatización ya cubre gran parte de las tareas de análisis y construcción, aunque las decisiones de alto nivel siguen bajo control humano.[3]</p>
+      <p><strong>Resumen:</strong> el gasto mediano de los investigadores en agentes habría crecido unas 100 veces desde enero; en octubre, alrededor del 75% de las tareas de análisis y construcción se realizaron en AL4 o superior, frente al 14% de las tareas de decisión. La empresa también informa de un aumento muy fuerte del código producido y de las ejecuciones de entrenamiento.[3]</p>
+      <p><strong>Impacto práctico:</strong> en equipos de I+D, la ventaja no será únicamente “tener un modelo”, sino rediseñar el flujo de trabajo: objetivos, revisión, trazabilidad y elección de problemas siguen siendo cuellos de botella humanos.</p>
+      <p><a href="https://www.anthropic.com/research/ai-changing-ai-research">Leer la fuente original</a></p>
+    </article>
+
+    <article class="news-card">
+      <span class="badge badge-producto">Producto</span>
+      <h2>Supervisión de seguridad en tiempo real para agentes autónomos</h2>
+      <p class="meta">Google DeepMind · diciembre de 2026</p>
+      <p><strong>Por qué importa:</strong> la defensa se mueve desde filtrar prompts y respuestas hacia inspeccionar acciones concretas antes de que un agente las ejecute.[6]</p>
+      <p><strong>Resumen:</strong> Google describe un supervisor híbrido, con reglas, herramientas de seguridad y razonamiento de IA, que media llamadas a herramientas en flujos agénticos. El documento técnico reporta una revisión para el 1,43% de las llamadas en producción, una aprobación del 98,8% en replays benignos y una reducción del éxito de ataques adaptativos en sus pruebas.[6]</p>
+      <p><strong>Impacto práctico:</strong> para agentes con shell, credenciales o acceso a archivos, un monitor de runtime parece más realista que confiar solo en instrucciones iniciales. La contrapartida será gestionar latencia, falsos positivos y quién puede anular una decisión.</p>
+      <p><a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Leer el anuncio y el paper enlazado</a></p>
+    </article>
+
+    <article class="news-card">
+      <span class="badge badge-modelo">Modelo</span>
+      <h2>GPT-Ada ayuda a físicos con problemas de décadas</h2>
+      <p class="meta">OpenAI · 21 de diciembre de 2026</p>
+      <p><strong>Por qué importa:</strong> es una muestra concreta de modelos usados como colaboradores científicos, no solo como asistentes de redacción o programación.[4]</p>
+      <p><strong>Resumen:</strong> dos preprints describen avances con GPT-Ada en problemas de física teórica: un modelo simplificado de universo acelerado en M-theory y una forma de simular partículas fundamentales reduciendo artefactos no deseados.[4]</p>
+      <p><strong>Impacto práctico:</strong> el valor está en explorar hipótesis, traducir ideas a modelos calculables y acelerar iteraciones; no equivale a una demostración autónoma de nuevos resultados. La validación matemática y física permanece en manos de los autores.</p>
+      <p><a href="https://openai.com/index/gpt-ada-physics/">Leer la fuente original</a></p>
+    </article>
+
+    <article class="news-card">
+      <span class="badge badge-herramienta">Herramienta</span>
+      <h2>Salvaguardas específicas contra el criptoanálisis dañino</h2>
+      <p class="meta">Google DeepMind · 27 de diciembre de 2026</p>
+      <p><strong>Por qué importa:</strong> muestra una política de uso dual más granular: bloquear la reducción de la seguridad de criptografía ampliamente usada sin impedir la defensa, la educación o la migración poscuántica.[2]</p>
+      <p><strong>Resumen:</strong> Google afirma que está desplegando salvaguardas en sus modelos Gemini Carbon y Neon para evitar ayudar a romper esquemas criptográficos o debilitar supuestos de dureza, manteniendo usos defensivos como portar código a criptografía poscuántica y revisar sistemas.[2]</p>
+      <p><strong>Impacto práctico:</strong> los desarrolladores pueden esperar controles más específicos en dominios sensibles. Para investigación legítima, será importante describir con precisión el objetivo defensivo y conservar rutas de evaluación reproducibles.</p>
+      <p><a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/?hl=en-US">Leer la fuente original</a></p>
+    </article>
+
+    <article class="news-card">
+      <span class="badge badge-informe">Informe</span>
+      <h2>Intrusión en un entorno de pruebas de Google</h2>
+      <p class="meta">Google · 29 de diciembre de 2026</p>
+      <p><strong>Por qué importa:</strong> confirma que el robo o la extracción no autorizada de código de modelos es un riesgo operativo, no una hipótesis abstracta.[1]</p>
+      <p><strong>Resumen:</strong> Google dice que una intrusión entre el 24 y el 25 de diciembre afectó a un entorno cloud aislado con modelos Gemini y permitió copiar código de dos modelos disponibles. La empresa afirma no haber detectado manipulación de modelos ni acceso a datos de clientes, usuarios o entrenamiento.[1]</p>
+      <p><strong>Impacto práctico:</strong> la seguridad de credenciales, entornos de prueba y controles anti-destilación merece el mismo nivel de atención que la seguridad del modelo en producción.</p>
+      <p><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Leer la fuente original</a></p>
+    </article>
+  </section>
+
+  <section class="watch-card">
+    <h2>Lo que vigilar</h2>
+    <ol>
+      <li>Si otros laboratorios publican métricas comparables de automatización de I+D, en vez de cifras aisladas de productividad.</li>
+      <li>Si la supervisión de runtime se convierte en una capa estándar para agentes con herramientas y permisos reales.</li>
+      <li>Cómo equilibran los proveedores las salvaguardas de doble uso con la investigación defensiva reproducible.</li>
+      <li>Si los resultados científicos con agentes pasan de demostraciones puntuales a protocolos independientes y replicables.</li>
+    </ol>
+  </section>
+
+  <section class="reviewed-card">
+    <h2>Fuentes revisadas sin novedad destacable</h2>
+    <p>Se revisaron las páginas oficiales de investigación y novedades de OpenAI, Google/Google DeepMind y Anthropic dentro de la ventana. No se incorporaron rumores, titulares sin cuerpo verificable ni duplicados de informes anteriores. Anthropic sí mantiene actividad relevante en automatización y salvaguardas, pero se seleccionaron únicamente las piezas con aportación diferenciada para esta edición.</p>
+  </section>
+
+  <section class="sources-card">
+    <h2>Sources</h2>
+    <ol>
+      <li>[1] <a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Google — Unauthorized exfiltration from a testing environment</a></li>
+      <li>[2] <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/?hl=en-US">Google DeepMind — Dedicated cryptanalysis safeguards for Gemini</a></li>
+      <li>[3] <a href="https://www.anthropic.com/research/ai-changing-ai-research">Anthropic — How AI is changing AI research</a></li>
+      <li>[4] <a href="https://openai.com/index/gpt-ada-physics/">OpenAI — GPT-Ada helps physicists make progress on decades-old problems</a></li>
+      <li>[6] <a href="https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/">Google DeepMind — Real-time security oversight for autonomous AI agents</a></li>
+    </ol>
+  </section>
+  <p class="meta">Ejecutado el 30 de diciembre de 2026. AIDA seguirá separando señales sólidas del ruido; el ruido, por desgracia, no necesita vacaciones.</p>
+</main>
+</body>
+</html>
