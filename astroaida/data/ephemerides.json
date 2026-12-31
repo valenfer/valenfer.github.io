@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-30T03:13:20.798365+00:00",
+  "fetched_at": "2026-12-31T03:21:12.698141+00:00",
   "status": "live",
-  "target_date": "2026-12-31",
+  "target_date": "2027-01-01",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,15 +10,36 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2026-12-31T00:00:00+01:00",
-    "end_local": "2027-01-01T12:00:00+01:00"
+    "start_local": "2027-01-01T00:00:00+01:00",
+    "end_local": "2027-01-02T12:00:00+01:00"
   },
-  "events": [],
+  "events": [
+    {
+      "id": "20270101_11_100-in-the-sky-org-fff00b558a4d-2027-01-01",
+      "type": "conjunction",
+      "title_es": "Conjunción",
+      "title_translation_status": "deterministic",
+      "summary_es": "Mercurio pasa por el lado opuesto del Sol",
+      "start_local": "2027-01-01T18:21:45+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Mercurio está bajo el horizonte (altitud -2.1°).",
+        "altitude_deg": -2.1,
+        "azimuth_deg": 240.6,
+        "sun_altitude_deg": -1.1
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270101_11_100"
+      }
+    }
+  ],
   "weather": {
-    "cloud_cover": 24.217391304347824,
-    "visibility": 46940.0,
+    "cloud_cover": 16.956521739130434,
+    "visibility": 44300.0,
     "precipitation_probability": 0,
-    "temperature": 8.6
+    "temperature": 7.8
   },
   "sources": [
     {
