@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2026-12-31T03:21:12.698141+00:00",
+  "fetched_at": "2027-01-01T03:28:42.516148+00:00",
   "status": "live",
-  "target_date": "2027-01-01",
+  "target_date": "2027-01-02",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,36 +10,70 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2027-01-01T00:00:00+01:00",
-    "end_local": "2027-01-02T12:00:00+01:00"
+    "start_local": "2027-01-02T00:00:00+01:00",
+    "end_local": "2027-01-03T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20270101_11_100-in-the-sky-org-fff00b558a4d-2027-01-01",
-      "type": "conjunction",
-      "title_es": "Conjunción",
-      "title_translation_status": "deterministic",
-      "summary_es": "Mercurio pasa por el lado opuesto del Sol",
-      "start_local": "2027-01-01T18:21:45+01:00",
+      "id": "20270102_17_100-in-the-sky-org-0d6968d5b3dc-2027-01-02",
+      "type": "other",
+      "title_es": "El cúmulo Messier 41 está bien situado",
+      "title_translation_status": "translated",
+      "summary_es": "El cúmulo estelar abierto M41 (NGC 2287\\; mag 4,5) en Can Mayor culmina alrededor de la medianoche, hora local.",
+      "start_local": "2027-01-03T00:57:34+01:00",
       "visibility": {
-        "status": "not_visible",
-        "label": "Bajo el horizonte",
-        "reason": "Mercurio está bajo el horizonte (altitud -2.1°).",
-        "altitude_deg": -2.1,
-        "azimuth_deg": 240.6,
-        "sun_altitude_deg": -1.1
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
       },
       "source": {
         "name": "In-The-Sky",
-        "url": "https://in-the-sky.org/news.php?id=20270101_11_100"
+        "url": "https://in-the-sky.org/news.php?id=20270102_17_100"
+      }
+    },
+    {
+      "id": "20270103_07_100-in-the-sky-org-893119dd1f1d-2027-01-02",
+      "type": "other",
+      "title_es": "Perihelio",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Tierra alcanza su punto más cercano al Sol",
+      "start_local": "2027-01-03T03:32:55+01:00",
+      "visibility": {
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270103_07_100"
+      }
+    },
+    {
+      "id": "20270103_11_100-in-the-sky-org-d068ffb266c5-2027-01-02",
+      "type": "other",
+      "title_es": "Venus en dicotomía",
+      "title_translation_status": "translated",
+      "summary_es": "Venus alcanza la fase media en el cielo del amanecer",
+      "start_local": "2027-01-03T09:19:09+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "No visible",
+        "reason": "Venus no observable: altitud 35.4°, Sol a 6.2°.",
+        "altitude_deg": 35.4,
+        "azimuth_deg": 164.8,
+        "sun_altitude_deg": 6.2
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270103_11_100"
       }
     }
   ],
   "weather": {
-    "cloud_cover": 16.956521739130434,
-    "visibility": 44300.0,
-    "precipitation_probability": 0,
-    "temperature": 7.8
+    "cloud_cover": 75.08695652173913,
+    "visibility": 41380.0,
+    "precipitation_probability": 5,
+    "temperature": 11.9
   },
   "sources": [
     {
