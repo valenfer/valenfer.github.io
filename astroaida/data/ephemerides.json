@@ -1,8 +1,8 @@
 {
   "source": "In-The-Sky / Open-Meteo",
-  "fetched_at": "2027-01-01T03:28:42.516148+00:00",
+  "fetched_at": "2027-01-02T03:03:05.232765+00:00",
   "status": "live",
-  "target_date": "2027-01-02",
+  "target_date": "2027-01-03",
   "timezone": "Europe/Madrid",
   "observer": {
     "latitude": 37.38283,
@@ -10,16 +10,16 @@
     "label": "Sevilla"
   },
   "observation_window": {
-    "start_local": "2027-01-02T00:00:00+01:00",
-    "end_local": "2027-01-03T12:00:00+01:00"
+    "start_local": "2027-01-03T00:00:00+01:00",
+    "end_local": "2027-01-04T12:00:00+01:00"
   },
   "events": [
     {
-      "id": "20270102_17_100-in-the-sky-org-0d6968d5b3dc-2027-01-02",
+      "id": "20270102_17_100-in-the-sky-org-0d6968d5b3dc-2027-01-03",
       "type": "other",
       "title_es": "El cúmulo Messier 41 está bien situado",
       "title_translation_status": "translated",
-      "summary_es": "El cúmulo estelar abierto M41 (NGC 2287\\; mag 4,5) en Can Mayor culmina alrededor de la medianoche, hora local.",
+      "summary_es": "El cúmulo estelar abierto M41 (NGC 2287\\; mag. 4,5) en Can Mayor culmina alrededor de la medianoche, hora local.",
       "start_local": "2027-01-03T00:57:34+01:00",
       "visibility": {
         "status": "contextual",
@@ -32,7 +32,7 @@
       }
     },
     {
-      "id": "20270103_07_100-in-the-sky-org-893119dd1f1d-2027-01-02",
+      "id": "20270103_07_100-in-the-sky-org-893119dd1f1d-2027-01-03",
       "type": "other",
       "title_es": "Perihelio",
       "title_translation_status": "deterministic",
@@ -49,7 +49,7 @@
       }
     },
     {
-      "id": "20270103_11_100-in-the-sky-org-d068ffb266c5-2027-01-02",
+      "id": "20270103_11_100-in-the-sky-org-d068ffb266c5-2027-01-03",
       "type": "other",
       "title_es": "Venus en dicotomía",
       "title_translation_status": "translated",
@@ -67,13 +67,70 @@
         "name": "In-The-Sky",
         "url": "https://in-the-sky.org/news.php?id=20270103_11_100"
       }
+    },
+    {
+      "id": "20270103_20_100-in-the-sky-org-69f6c7de69cb-2027-01-03",
+      "type": "conjunction",
+      "title_es": "Conjunción",
+      "title_translation_status": "deterministic",
+      "summary_es": "La Luna y Venus comparten la misma ascensión recta\\, con una separación de 8°45'",
+      "start_local": "2027-01-03T18:32:10+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Luna está bajo el horizonte (altitud -42.6°).",
+        "altitude_deg": -42.6,
+        "azimuth_deg": 269.0,
+        "sun_altitude_deg": -2.7
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270103_20_100"
+      }
+    },
+    {
+      "id": "20270103_11_102-in-the-sky-org-6754001c609c-2027-01-03",
+      "type": "other",
+      "title_es": "Venus en su mayor elongación al oeste",
+      "title_translation_status": "translated",
+      "summary_es": "Venus es brillante y está bien situada en el cielo del amanecer.",
+      "start_local": "2027-01-03T19:21:26+01:00",
+      "visibility": {
+        "status": "not_visible",
+        "label": "Bajo el horizonte",
+        "reason": "Venus está bajo el horizonte (altitud -46.8°).",
+        "altitude_deg": -46.8,
+        "azimuth_deg": 288.2,
+        "sun_altitude_deg": -11.7
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270103_11_102"
+      }
+    },
+    {
+      "id": "20270104_10_100-in-the-sky-org-e753fb86255e-2027-01-03",
+      "type": "meteor_shower",
+      "title_es": "Lluvia de meteoros",
+      "title_translation_status": "deterministic",
+      "summary_es": "La lluvia de meteoros de las Cuadrántidas alcanza su punto álgido",
+      "start_local": "2027-01-04T05:45:57+01:00",
+      "visibility": {
+        "status": "contextual",
+        "label": "Acontecimiento astronómico",
+        "reason": "El catálogo no aporta un objeto único cuya altura pueda verificarse."
+      },
+      "source": {
+        "name": "In-The-Sky",
+        "url": "https://in-the-sky.org/news.php?id=20270104_10_100"
+      }
     }
   ],
   "weather": {
-    "cloud_cover": 75.08695652173913,
-    "visibility": 41380.0,
+    "cloud_cover": 76.52173913043478,
+    "visibility": 41460.0,
     "precipitation_probability": 5,
-    "temperature": 11.9
+    "temperature": 14.7
   },
   "sources": [
     {
